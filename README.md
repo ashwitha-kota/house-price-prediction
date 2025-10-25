@@ -1,3 +1,7 @@
+Excited to share my Data Science project completed during my internship at Outrix!
+( House Price Prediction)
+
+
 Objective
 
 To predict the price of a house based on key input features.
